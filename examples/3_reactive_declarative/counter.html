@@ -1,0 +1,12 @@
+<div data-controller="counter">
+  <span data-bind-attr="class~counter#displayClasses">
+    <span data-bind-text="counter#count"></span> of
+    <span data-bind-text="counter#max"></span>
+  </span>
+
+  <button data-action="counter#increment">⬆️</button>
+  <button data-bind-attr="disabled~counter#count:lte(0)" data-action="counter#decrement">⬇️</button>
+  <button data-action="counter#addFive">⬆️⬆️⬆️⬆️⬆️</button>
+  
+  <input name="count" type="hidden" data-bind-attr="value~counter#count">
+</div>

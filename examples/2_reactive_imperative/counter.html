@@ -1,0 +1,12 @@
+<div data-controller="counter" data-counter-count-value="0" data-counter-max-value="5">
+  <span data-counter-target="display">
+    <span data-counter-target="count"></span> of
+    <span data-counter-target="max"></span>
+  </span>
+
+  <button data-action="counter#increment" data-counter-target="increment">⬆️</button>
+  <button data-action="counter#decrement" data-counter-target="decrement">⬇️</button>
+  <button data-action="counter#addFive">⬆️⬆️⬆️⬆️⬆️</button>
+
+  <input name="count" type="hidden" data-counter-target="input">
+</div>
